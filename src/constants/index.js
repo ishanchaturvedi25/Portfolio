@@ -56,7 +56,7 @@ const technologies = [
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg',
   },
   {
-    stack: ['frameworks', 'all'],
+    stack: ['cloud & database', 'all'],
     name: 'MongoDB',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg',
   },
