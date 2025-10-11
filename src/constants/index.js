@@ -27,8 +27,8 @@ const technologies = [
   },
   {
     stack: ['languages', 'all'],
-    name: 'Java',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg',
+    name: 'Go',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg',
   },
   {
     stack: ['languages', 'all'],
@@ -44,16 +44,6 @@ const technologies = [
     stack: ['languages', 'all'],
     name: 'JavaScript',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg',
-  },
-  {
-    stack: ['frameworks', 'all'],
-    name: 'Spring',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg',
-  },
-  {
-    stack: ['frameworks', 'all'],
-    name: 'Hibernate',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg',
   },
   {
     stack: ['cloud & database', 'all'],
@@ -134,11 +124,6 @@ const technologies = [
     stack: ['tools', 'all'],
     name: 'VS Code',
     icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg',
-  },
-  {
-    stack: ['tools', 'all'],
-    name: 'Maven',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg',
   },
   {
     stack: ['cloud & database', 'all'],
